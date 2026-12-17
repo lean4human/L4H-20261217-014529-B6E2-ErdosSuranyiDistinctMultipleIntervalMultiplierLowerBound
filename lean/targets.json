@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-014529-B6E2-ErdosSuranyiDistinctMultipleIntervalMultiplierLowerBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "b2192607c8de7af7712f618fae20e9e94f2c4fe1c58b1bd63c19181193f3fbb6",
+      "source": {
+        "revision": "65d480b5edad9fa78ecbcaae54a40e8412ac48d8",
+        "path": "README.md",
+        "sha256": "1253fd5ff0da86f72ee3f706d99fae1c6984d65c98b27b084de33bd10b4c008e",
+        "authors": [
+          "Samuel Korsky"
+        ],
+        "locator": "Erdős–Surányi 1959, Section 10, printed p. 45. Erdős 1992, Section 1, printed p. 35, the request immediately after equation (2). Exact lower-bound improvement in Korsky’s post 9031, first paragraph, from Chen–Korsky arXiv:2607.26450v2, Theorem 1.3, p. 2 and proof in Section 5, pp. 7–8.",
+        "prior_credit": "Kaizhe Chen and Samuel Korsky proved the consecutive-divisor lower bound in Theorem 1.3. Samuel Korsky spelled out the resulting improvement for Problem 709 in post 9031. The transfer uses the last failing integer length divided by the largest divisor."
+      },
+      "reading": {
+        "en": {
+          "statement": "Prove that for every $\\varepsilon>0$ there exists an integer $N\\ge 3$ such that for every integer $n\\ge N$,\n$$\\exp\\!\\left(\\left(\\frac{\\log 2}{2}-\\varepsilon\\right)\\frac{\\log n}{\\log\\log n}\\right)\\le f(n).$$\nAll logarithms are natural.",
+          "title": "Erdős–Surányi Problem 709 on an improved lower bound for matching distinct multiples in integer intervals",
+          "value": "This lower bound exceeds every fixed power of the logarithm. It quantifies how much interval length can be required to avoid collisions among distinct multiples of arbitrary divisors."
+        },
+        "zh": {
+          "statement": "证明对每个 $\\varepsilon>0$，都存在整数 $N\\ge 3$，使得对每个整数 $n\\ge N$，均有\n$$\\exp\\!\\left(\\left(\\frac{\\log 2}{2}-\\varepsilon\\right)\\frac{\\log n}{\\log\\log n}\\right)\\le f(n).$$\n所有对数均为自然对数。",
+          "title": "埃尔德什–苏兰伊第 709 题中互异倍数匹配所需区间倍数的改进下界",
+          "value": "这个下界的增长速度超过对数的任意固定正幂，量化了为任意除数集合选取互异倍数时可能需要的区间长度。"
+        }
+      }
+    }
+  }
 }
